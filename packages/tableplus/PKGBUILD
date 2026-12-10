@@ -6,7 +6,7 @@
 
 pkgname=tableplus
 pkgver='27.4.1.402'
-pkgrel='1'
+pkgrel='2'
 pkgdesc='Modern, native, and friendly GUI tool for relational databases (Alpha)'
 arch=('x86_64' 'aarch64')
 url='https://tableplus.com/'
@@ -36,6 +36,6 @@ package() {
     install -Dm755 "$srcdir/opt/tableplus/tableplus" -t "$pkgdir/opt/tableplus/"
     install -Dm644 "$srcdir/opt/tableplus/tableplus.desktop" -t "$pkgdir/usr/share/applications/"
     install -Dm644 "$srcdir/LICENSE" "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
-    cp -r "$srcdir/opt/tableplus/resource" "$pkgdir/opt/tableplus/"
+    cp -R "$srcdir/opt/tableplus/resource" "$pkgdir/opt/tableplus/"
     ln -s /opt/tableplus/tableplus "$pkgdir/usr/bin/tableplus"
 }

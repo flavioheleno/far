@@ -10,7 +10,7 @@ pkgname=fritzing
 # while there is also "d" for development versions. This would not be correctly
 # parsed by `pkgver` anyway (d > b), so let's leave out the b suffix entirely.
 pkgver=1.0.8
-pkgrel=1
+pkgrel=2
 
 # Reviewed upstream application and parts commits. Updates watch source-version
 # bump commits; see README.md before changing the parts pin.
@@ -79,7 +79,7 @@ package() {
   # We want a system-wide installation of the parts library. Following steps are
   # derived from tools/linux_release_script/release.sh. However, we drop the .git
   # subfolder afterwards as it is not required at runtime.
-  cp -dr "${srcdir}"/fritzing-parts "${pkgdir}"/usr/share/fritzing/
+  cp -dR "${srcdir}"/fritzing-parts "${pkgdir}"/usr/share/fritzing/
   "${pkgdir}"/usr/bin/Fritzing \
     -db "${pkgdir}"/usr/share/fritzing/fritzing-parts/parts.db \
     -pp "${pkgdir}"/usr/share/fritzing/fritzing-parts \

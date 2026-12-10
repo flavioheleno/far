@@ -1,7 +1,7 @@
 pkgbase = fritzing
 	pkgdesc = PCB layout prototyping application
 	pkgver = 1.0.8
-	pkgrel = 1
+	pkgrel = 2
 	url = http://fritzing.org
 	install = fritzing.install
 	arch = aarch64
