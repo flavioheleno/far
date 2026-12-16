@@ -1,6 +1,6 @@
 # Maintainer: Flavio Heleno <flaviohbatista@gmail.com>
 pkgname=extrudo-appimage
-pkgver='0.11.0'
+pkgver='0.12.0'
 pkgrel='1'
 pkgdesc='Open-source parametric CAD with sketches, features, and a timeline'
 arch=('x86_64')
@@ -13,9 +13,9 @@ provides=('extrudo')
 conflicts=('extrudo' 'extrudo-bin')
 options=('!strip' '!debug')
 
-_url='https://github.com/zoltanf/extrudo/releases/download/v0.11.0/extrudo-0.11.0-linux-x86_64.AppImage'
+_url='https://github.com/zoltanf/extrudo/releases/download/v0.12.0/extrudo-0.12.0-linux-x86_64.AppImage'
 source=("extrudo-${pkgver}.AppImage::${_url}")
-sha256sums=('9520bcf64552ca784a16e6e1288521b3654e13c28b68afeac1eecef2a70d2d00')
+sha256sums=('e7b0884d9365c5f122a9d779ad48893e839b8f702af4689eab4b80ae530b9df9')
 
 prepare() {
   # Read desktop icons without running the upstream AppImage.
